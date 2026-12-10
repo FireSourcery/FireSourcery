@@ -1,0 +1,32 @@
+/* FireSourcery colour scheme for HTML pages: dark ink grounds, warm paper for light ones, and a heat ramp from ember red to gold for accents.
+ * Written by palette.py from colors.tokens.json: edit the tokens, not this file. */
+:root {
+  /* ink */
+  --fs-ink-950: #0c0606;  /* Page background */
+  --fs-ink-900: #120c0c;  /* Raised panels: code blocks, insets, media frames */
+  --fs-ink-glow: #2a0e08;  /* The warm glow the page background fades from, at the top */
+  /* paper */
+  --fs-paper: #f6f1ea;  /* Light ground */
+  /* heat */
+  --fs-heat-ember: #b80d10;  /* Deepest accent */
+  --fs-heat-flame: #e2290f;  /* Strong accent */
+  --fs-heat-blaze: #f46a12;  /* The main accent: primary buttons, active states */
+  --fs-heat-amber: #ffae22;  /* Focus rings and highlights */
+  --fs-heat-gold: #ffd84e;  /* Brightest accent */
+  /* text */
+  --fs-text-primary: #fbeee6;  /* Headings and body text on ink */
+  --fs-text-secondary: #c9ada0;  /* Supporting text on ink */
+  --fs-text-accent: #ff8a3a;  /* Eyebrows, numbers and highlights on ink */
+  --fs-text-link: #ffcf6e;  /* Links on ink */
+  --fs-text-on-paper: #3a1a10;  /* Text and controls on paper */
+  --fs-text-on-paper-secondary: #7a5a4a;  /* Supporting text on paper */
+  /* surface */
+  --fs-surface-card: #260e0a9e;  /* Cards over the page: dark ember at 62% */
+  --fs-surface-line: #ff965a29;  /* Hairlines and borders: warm orange at 16% */
+  --fs-surface-control: #140806bd;  /* Secondary buttons and chips: ink at 74% */
+  /* gradient */
+  --fs-gradient-heat-stops: var(--fs-heat-ember) 0%, var(--fs-heat-flame) 28%, var(--fs-heat-blaze) 55%, var(--fs-heat-amber) 80%, var(--fs-heat-gold) 100%;
+  --fs-gradient-heat: linear-gradient(90deg, var(--fs-gradient-heat-stops));
+  --fs-gradient-page-stops: var(--fs-ink-glow) 0%, var(--fs-ink-950) 70%;
+  --fs-gradient-page: radial-gradient(80% 60% at 50% 0%, var(--fs-gradient-page-stops));
+}
