@@ -18,4 +18,4 @@ Embedded motor control, the host tools that talk to it, and a modular Obsidian v
 | **Modular vault** | One repository per module, each with its own history and origin. Your personal records get a module with a private origin |
 | **Object notes** | Typed records such as a person, a meeting or a project. Each type is a template, a Fileclass class and a Base, paired by name |
 
-<p align="center"><a href="https://firesourcery.github.io/">firesourcery.github.io/FireSourcery</a></p>
+<p align="center"><a href="https://firesourcery.github.io/">firesourcery.github.io</a></p>
